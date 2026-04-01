@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th {
+        background-color: dodgerblue;
+        color: white;
+      }
+      th,
+      td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: center;
+      }
+      #empty {
+        background-color: white;
+      }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th></th>
+            <th>Breakfast</th>
+            <th>Lunch</th>
+            <th>Dinner</th>    
+        </tr>
+        <tr>
+            <th>Monday</th>
+            <td>Salad</td>
+            <td>Salad</td>
+            <td>Chicken</td>
+        </tr>
+        <tr>
+            <th>Tuesday</th>
+            <td rowspan="2">Toast</td>
+            <td rowspan="2">Chicken</td>
+            <td>Pasta</td>
+        </tr>
+        <tr>
+            <th>Wednesday</th>
+            <td>Chicken</td>
+        </tr>
+        <tr>
+            <th>Thursday</th>
+            <td colspan="3">Pasta</td>
+        </tr>
+    </table>
+    
+</body>
+</html>

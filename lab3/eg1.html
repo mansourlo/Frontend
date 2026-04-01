@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Démonstration des sélecteurs CSS</title>
+    </head>
+    <style>
+        h1{
+            color: blue;
+            font-family:Arial, Helvetica, sans-serif;
+            
+        }
+        #introduction{
+            background-color:wheat;
+            border-left:  solid yellow;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        h2{
+            color: dodgerblue;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h2 ~ p {
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            
+        }
+        #link{
+            font-size: larger;
+            color:green;
+            font-family:Arial, Helvetica, sans-serif;
+            text-decoration: none;
+        }
+        #red{
+            color: red;
+        }
+        a {
+            color:red;
+            font-family: Arial, Helvetica, sans-serif;
+            text-decoration: none;
+        }
+         
+        
+        
+
+    </style>
+
+<body>
+  <h1>Démonstration des sélecteurs CSS</h1>
+  <div id="introduction" class="note">
+    Ce document démontre les différents types de sélecteurs CSS.
+  </div>
+  <h2>Liens et Navigation</h2>
+  <p>Voici quelques liens pour démontrer les sélecteurs.</p>
+  <div class="container">
+    <ul>
+        <li><a id="link" href="https://example.com">Lien HTTPS</a></li>
+        <li><a href="http://example.org">Lien HTTP</a></li>
+        <li><a href="document.pdf" id="red">Lien PDF</a></li>
+        <li><a href="page-example.html">Page exemple</a></li>
+    </ul>
+  <p>Ce paragraphe est dans un conteneur.</p>
+  </div>
+  <p>Ce paragraphe suit un div, pas un h2.</p>
+  <h2>Section Suivante</h2>
+  <p>Ce paragraphe suit directement un h2 (frère direct).</p>
+  <p>Ce paragraphe est aussi un frère de h2, mais pas direct.</p>
+</body>
+</html>

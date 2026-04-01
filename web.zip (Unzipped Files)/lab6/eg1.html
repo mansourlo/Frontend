@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Démonstration des sélecteurs CSS</title>
+    <style>
+      /* Sélecteur universel */
+      * {
+        font-family: Arial, sans-serif;
+      }
+
+      /* Sélecteur de type */
+      h1,
+      h2,
+      h3 {
+        color: #3498db;
+      }
+
+      /* Sélecteur de classe */
+      .note {
+        background-color: #fffacd;
+        padding: 10px;
+        border-left: 3px solid #ffd700;
+      }
+
+      /* Sélecteur d'identifiant */
+      #introduction {
+        font-weight: bold;
+        font-size: 1.2em;
+      }
+
+      /* Sélecteur d'enfant */
+      li > a {
+        color: #e74c3c;
+        text-decoration: none;
+      }
+
+      /* Sélecteur de descendants */
+      .container p {
+        line-height: 1.5;
+      }
+
+      /* Sélecteur de frères directs */
+      h2 + p {
+        font-style: italic;
+      }
+
+      /* Sélecteur de frères */
+      h2 ~ p {
+        margin-left: 20px;
+      }
+
+      /* Sélecteurs d'attributs */
+      a[href^="https"] {
+        color: green;
+      }
+
+      a[href$=".pdf"] {
+        color: red;
+      }
+
+      a[href*="example"] {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Démonstration des sélecteurs CSS</h1>
+
+    <div id="introduction" class="note">
+      Ce document démontre les différents types de sélecteurs CSS.
+    </div>
+
+    <h2>Liens et Navigation</h2>
+    <p>Voici quelques liens pour démontrer les sélecteurs.</p>
+
+    <div class="container">
+      <ul>
+        <li><a href="https://example.com">Lien HTTPS</a></li>
+        <li><a href="http://example.org">Lien HTTP</a></li>
+        <li><a href="document.pdf">Lien PDF</a></li>
+        <li><a href="page-example.html">Page exemple</a></li>
+      </ul>
+      <p>Ce paragraphe est dans un conteneur.</p>
+    </div>
+
+    <p>Ce paragraphe suit un div, pas un h2.</p>
+    <h2>Section Suivante</h2>
+    <p>Ce paragraphe suit directement un h2 (frère direct).</p>
+    <p>Ce paragraphe est aussi un frère de h2, mais pas direct.</p>
+  </body>
+</html>

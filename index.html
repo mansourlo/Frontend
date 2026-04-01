@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription-DUT2 INF</title>
+    <link rel="stylesheet" href="index.css"/>
+</head>
+<body>
+    <form>
+        <div class="container">
+            <h1>Inscription</h1>
+            <label for="first-name">Prenom:
+                <input type="text" id="first-name" placeholder="Entrer votre Prenom" required />
+            </label>
+
+            <label for="last-name">Nom:
+                <input type="text" id="last-name" placeholder="Entrer votre nom" required/>
+            </label>
+
+            <label for="numero">Numero de telephone:
+                <input type="text" id="numero" placeholder="Numero de telephone" required/>
+            </label>
+
+            <label for="password">Mot de passe:</label>
+                <input type="password" id="password" placeholder="Mot de passe" required/>
+                <input onclick="togglePassword()" type="button" value="👀" >
+            
+            <label for="password2">Confirmer mot de passe:</label>
+            <input type="password" id="password2" placeholder="Mot de passe" required/>
+            <input onclick="togglePassword2()" type="button" value="👀" >    
+            
+
+            <label for="photo">Photo:
+                <input type="file" id="photo"  required/>
+            </label>
+
+            <button type="submit">Soumettre</button>
+        </div>
+    </form>
+    <script>
+function togglePassword() {
+    const passwd = document.getElementById("password");
+    if (passwd.type === "password") {
+        passwd.type = "text";
+    } else {
+        passwd.type = "password";
+    }
+}
+function togglePassword2() {
+    const passwd = document.getElementById("password2");
+    if (passwd.type === "password") {
+        passwd.type = "text";
+    } else {
+        passwd.type = "password";
+    }
+}
+function Submit() {
+    
+}
+</script>
+
+</body>
+</html>
